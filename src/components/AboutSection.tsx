@@ -16,6 +16,7 @@ import TextBut from '../assets/but.png'
 import TextAnd from '../assets/and.png'
 import TextHobby from '../assets/hobby.png'
 import '../styles/AboutSection.scss'
+import { getAgeWithLabel } from '../utils/getAgeLabel'
 
 type Props = {}
 
@@ -44,7 +45,7 @@ export const AboutSection = (props: Props) => {
           whileInView={{ y: -60, opacity: 1 }}
           transition={{ duration: 1 }}
           viewport={{ once: true }}>
-          Мне 27 лет. Опыт более 4-х лет. Коммерческий опыт более 2-х лет
+          Мне {getAgeWithLabel('20.06.1997')}. Опыт более 5-х лет. Коммерческий опыт более 3-х лет
         </motion.p>
       </div>
       <div

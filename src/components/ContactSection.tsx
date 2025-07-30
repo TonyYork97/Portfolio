@@ -32,7 +32,7 @@ export const ContactSection = () => {
         <div className='contact-icons'>
           <img src={Telegram2} alt="" />
           <img src={Whatsapp} alt="" />
-          <img src={Viber} alt="" />
+          {/* <img src={Viber} alt="" /> */}
         </div>
         <div className='contact-link'>
           <ContactLink src={Telephone} value="+79198163428" />

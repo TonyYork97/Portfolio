@@ -67,7 +67,7 @@ export const SkillsSection = (props: Props) => {
               initial={{ y: 50, opacity: 0 }}
               whileInView={{ y: 0, opacity: 1 }}
               transition={{ duration: 1 }}
-              viewport={{ once: true }} className='progress-title'>REACT</motion.div>
+              viewport={{ once: true }} className='progress-title'>REACT, VUE</motion.div>
           </div>
 
           <div className="progress-block">
