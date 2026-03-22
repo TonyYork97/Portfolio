@@ -6,7 +6,6 @@ import ContactLose from '../assets/lose.png'
 import ContactMe from '../assets/me2.png'
 import Telephone from '../assets/telephone.svg'
 import Whatsapp from '../assets/whatsapp2.svg'
-import Viber from '../assets/viber2.svg'
 import Telegram2 from '../assets/telegram2.svg'
 import Mail from '../assets/email.svg'
 import { MotionViewImage } from './MotionViewImage'
@@ -32,7 +31,6 @@ export const ContactSection = () => {
         <div className='contact-icons'>
           <img src={Telegram2} alt="" />
           <img src={Whatsapp} alt="" />
-          {/* <img src={Viber} alt="" /> */}
         </div>
         <div className='contact-link'>
           <ContactLink src={Telephone} value="+79198163428" />
